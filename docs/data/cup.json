@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T00:38:26+00:00",
+ "generated_at": "2026-11-30T09:38:37+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
  "nfl_week": 12,
@@ -3846,8 +3846,8 @@
       {
        "week": 12,
        "state": "live",
-       "a": 155.92,
-       "b": 204.22
+       "a": 181.22,
+       "b": 216.02
       },
       {
        "week": 13,
@@ -3856,8 +3856,8 @@
        "b": null
       }
      ],
-     "total_a": 155.92,
-     "total_b": 204.22,
+     "total_a": 181.22,
+     "total_b": 216.02,
      "winner": null,
      "tiebreak": false
     },
@@ -3892,7 +3892,7 @@
        "week": 12,
        "state": "live",
        "a": 249.52,
-       "b": 211.34
+       "b": 219.79
       },
       {
        "week": 13,
@@ -3902,7 +3902,7 @@
       }
      ],
      "total_a": 249.52,
-     "total_b": 211.34,
+     "total_b": 219.79,
      "winner": null,
      "tiebreak": false
     },
