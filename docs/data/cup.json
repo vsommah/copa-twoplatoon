@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-30T23:13:53+00:00",
+ "generated_at": "2026-12-01T12:02:42+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
- "nfl_week": 12,
+ "nfl_week": 13,
  "seeds_frozen": true,
  "teams": {
   "A1": {
@@ -3800,19 +3800,19 @@
      "legs": [
       {
        "week": 12,
-       "state": "live",
-       "a": 261.75,
-       "b": 219.34
+       "state": "done",
+       "a": 275.95,
+       "b": 243.34
       },
       {
        "week": 13,
-       "state": "future",
-       "a": null,
-       "b": null
+       "state": "live",
+       "a": 0,
+       "b": 0
       }
      ],
-     "total_a": 261.75,
-     "total_b": 219.34,
+     "total_a": 275.95,
+     "total_b": 243.34,
      "winner": null,
      "tiebreak": false
     },
@@ -3845,19 +3845,19 @@
      "legs": [
       {
        "week": 12,
-       "state": "live",
-       "a": 181.22,
-       "b": 216.02
+       "state": "done",
+       "a": 233.72,
+       "b": 224.02
       },
       {
        "week": 13,
-       "state": "future",
-       "a": null,
-       "b": null
+       "state": "live",
+       "a": 0,
+       "b": 0
       }
      ],
-     "total_a": 181.22,
-     "total_b": 216.02,
+     "total_a": 233.72,
+     "total_b": 224.02,
      "winner": null,
      "tiebreak": false
     },
@@ -3890,18 +3890,18 @@
      "legs": [
       {
        "week": 12,
-       "state": "live",
-       "a": 249.52,
+       "state": "done",
+       "a": 312.12,
        "b": 219.79
       },
       {
        "week": 13,
-       "state": "future",
-       "a": null,
-       "b": null
+       "state": "live",
+       "a": 0,
+       "b": 0
       }
      ],
-     "total_a": 249.52,
+     "total_a": 312.12,
      "total_b": 219.79,
      "winner": null,
      "tiebreak": false
@@ -3935,19 +3935,19 @@
      "legs": [
       {
        "week": 12,
-       "state": "live",
-       "a": 238.8,
-       "b": 202.61
+       "state": "done",
+       "a": 277.16,
+       "b": 286.81
       },
       {
        "week": 13,
-       "state": "future",
-       "a": null,
-       "b": null
+       "state": "live",
+       "a": 0,
+       "b": 0
       }
      ],
-     "total_a": 238.8,
-     "total_b": 202.61,
+     "total_a": 277.16,
+     "total_b": 286.81,
      "winner": null,
      "tiebreak": false
     }
