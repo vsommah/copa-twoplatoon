@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-08T03:43:52+00:00",
+ "generated_at": "2026-12-08T15:18:51+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
- "nfl_week": 13,
+ "nfl_week": 14,
  "seeds_frozen": true,
  "teams": {
   "A1": {
@@ -718,7 +718,11 @@
   "A2": "Oitavas",
   "B12": "Oitavas",
   "A5": "Oitavas",
-  "D1": "Oitavas"
+  "D1": "Oitavas",
+  "B4": "Quartas",
+  "C3": "Quartas",
+  "A6": "Quartas",
+  "D3": "Quartas"
  },
  "standings": {
   "A": [
@@ -3806,14 +3810,14 @@
       },
       {
        "week": 13,
-       "state": "live",
-       "a": 197.5,
-       "b": 199.12
+       "state": "done",
+       "a": 202.0,
+       "b": 205.02
       }
      ],
-     "total_a": 473.45,
-     "total_b": 442.46,
-     "winner": null,
+     "total_a": 477.95,
+     "total_b": 448.36,
+     "winner": "A1",
      "tiebreak": false
     },
     {
@@ -3851,14 +3855,14 @@
       },
       {
        "week": 13,
-       "state": "live",
+       "state": "done",
        "a": 258.38,
-       "b": 207.77
+       "b": 209.77
       }
      ],
      "total_a": 492.1,
-     "total_b": 431.79,
-     "winner": null,
+     "total_b": 433.79,
+     "winner": "A3",
      "tiebreak": false
     },
     {
@@ -3896,14 +3900,14 @@
       },
       {
        "week": 13,
-       "state": "live",
-       "a": 157.81,
+       "state": "done",
+       "a": 162.31,
        "b": 194.88
       }
      ],
-     "total_a": 469.93,
+     "total_a": 474.43,
      "total_b": 414.67,
-     "winner": null,
+     "winner": "E4",
      "tiebreak": false
     },
     {
@@ -3941,14 +3945,14 @@
       },
       {
        "week": 13,
-       "state": "live",
-       "a": 224.6,
+       "state": "done",
+       "a": 226.6,
        "b": 144.75
       }
      ],
-     "total_a": 501.76,
+     "total_a": 503.76,
      "total_b": 431.56,
-     "winner": null,
+     "winner": "E2",
      "tiebreak": false
     }
    ]
@@ -3963,16 +3967,36 @@
    "matches": [
     {
      "id": "SF-01",
-     "a": null,
-     "b": null,
+     "a": {
+      "id": "A1",
+      "series": "A",
+      "seed": 1,
+      "label": "1-A",
+      "name": "Bragil",
+      "owner": "Bragil",
+      "roster_id": 7,
+      "record": "4-1",
+      "pf_seed": 1351.63
+     },
+     "b": {
+      "id": "A3",
+      "series": "A",
+      "seed": 3,
+      "label": "3-A",
+      "name": "HÜGHNARØK",
+      "owner": "Kaveira",
+      "roster_id": 2,
+      "record": "4-1",
+      "pf_seed": 1241.34
+     },
      "tbd_a": "Venc. QF-01",
      "tbd_b": "Venc. QF-02",
      "legs": [
       {
        "week": 14,
-       "state": "future",
-       "a": null,
-       "b": null
+       "state": "live",
+       "a": 0,
+       "b": 0
       },
       {
        "week": 15,
@@ -3981,23 +4005,43 @@
        "b": null
       }
      ],
-     "total_a": null,
-     "total_b": null,
+     "total_a": 0,
+     "total_b": 0,
      "winner": null,
      "tiebreak": false
     },
     {
      "id": "SF-02",
-     "a": null,
-     "b": null,
+     "a": {
+      "id": "E4",
+      "series": "E",
+      "seed": 4,
+      "label": "4-E",
+      "name": "Mogi Lokomotiv",
+      "owner": "douglaslsalles",
+      "roster_id": 12,
+      "record": "3-2",
+      "pf_seed": 1389.32
+     },
+     "b": {
+      "id": "E2",
+      "series": "E",
+      "seed": 2,
+      "label": "2-E",
+      "name": "pedrotti",
+      "owner": "pedrotti",
+      "roster_id": 11,
+      "record": "4-1",
+      "pf_seed": 1282.12
+     },
      "tbd_a": "Venc. QF-03",
      "tbd_b": "Venc. QF-04",
      "legs": [
       {
        "week": 14,
-       "state": "future",
-       "a": null,
-       "b": null
+       "state": "live",
+       "a": 0,
+       "b": 0
       },
       {
        "week": 15,
@@ -4006,8 +4050,8 @@
        "b": null
       }
      ],
-     "total_a": null,
-     "total_b": null,
+     "total_a": 0,
+     "total_b": 0,
      "winner": null,
      "tiebreak": false
     }
@@ -4138,6 +4182,12 @@
       "pf": null
      },
      {
+      "id": "A6",
+      "name": "TioDab",
+      "label": "6-A",
+      "pf": null
+     },
+     {
       "id": "A7",
       "name": "KriguerAntunes",
       "label": "7-A",
@@ -4194,6 +4244,12 @@
       "id": "B3",
       "name": "MorandiHawks",
       "label": "3-B",
+      "pf": null
+     },
+     {
+      "id": "B4",
+      "name": "Ravengers",
+      "label": "4-B",
       "pf": null
      },
      {
@@ -4259,6 +4315,12 @@
       "id": "C2",
       "name": "CopacaBears",
       "label": "2-C",
+      "pf": null
+     },
+     {
+      "id": "C3",
+      "name": "Eduardocfilho",
+      "label": "3-C",
       "pf": null
      },
      {
@@ -4330,6 +4392,12 @@
       "id": "D2",
       "name": "Piracicaba Ravens",
       "label": "2-D",
+      "pf": null
+     },
+     {
+      "id": "D3",
+      "name": "ZekMVP2022",
+      "label": "3-D",
       "pf": null
      },
      {
