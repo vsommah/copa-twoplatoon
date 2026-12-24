@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T03:37:25+00:00",
+ "generated_at": "2026-12-24T11:16:46+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
  "nfl_week": 16,
@@ -4048,11 +4048,11 @@
       {
        "week": 15,
        "state": "done",
-       "a": 274.74,
+       "a": 273.74,
        "b": 212.93
       }
      ],
-     "total_a": 523.58,
+     "total_a": 522.58,
      "total_b": 464.91,
      "winner": "E4",
      "tiebreak": false
