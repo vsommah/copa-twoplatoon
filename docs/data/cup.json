@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:32:49+00:00",
+ "generated_at": "2026-12-26T09:37:03+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
  "nfl_week": 16,
@@ -4186,34 +4186,28 @@
    "A": {
     "teams": [
      {
-      "id": "A4",
-      "name": "Dream Team",
-      "label": "4-A",
-      "pf": 14.9
-     },
-     {
       "id": "A3",
       "name": "HÜGHNARØK",
       "label": "3-A",
       "pf": 17.0
      },
      {
+      "id": "A4",
+      "name": "Dream Team",
+      "label": "4-A",
+      "pf": 26.0
+     },
+     {
       "id": "A2",
       "name": "Placa na Caveira",
       "label": "2-A",
-      "pf": 42.36
-     },
-     {
-      "id": "A9",
-      "name": "Manga5",
-      "label": "9-A",
-      "pf": 51.9
+      "pf": 53.36
      },
      {
       "id": "A12",
       "name": "Lutfi Lycans",
       "label": "12-A",
-      "pf": 55.6
+      "pf": 58.6
      },
      {
       "id": "A11",
@@ -4222,10 +4216,10 @@
       "pf": 70.2
      },
      {
-      "id": "A6",
-      "name": "TioDab",
-      "label": "6-A",
-      "pf": 71.84
+      "id": "A9",
+      "name": "Manga5",
+      "label": "9-A",
+      "pf": 73.0
      },
      {
       "id": "A7",
@@ -4234,22 +4228,28 @@
       "pf": 74.0
      },
      {
-      "id": "A8",
-      "name": "Droid Hunters",
-      "label": "8-A",
-      "pf": 83.46
-     },
-     {
       "id": "A10",
       "name": "WuTeam",
       "label": "10-A",
       "pf": 85.3
      },
      {
+      "id": "A8",
+      "name": "Droid Hunters",
+      "label": "8-A",
+      "pf": 103.84
+     },
+     {
       "id": "A5",
       "name": "Direful Teachers",
       "label": "5-A",
-      "pf": 100.2
+      "pf": 108.2
+     },
+     {
+      "id": "A6",
+      "name": "TioDab",
+      "label": "6-A",
+      "pf": 110.84
      }
     ],
     "loser": null
@@ -4260,13 +4260,7 @@
       "id": "B6",
       "name": "MacedoSeahawks",
       "label": "6-B",
-      "pf": 12.3
-     },
-     {
-      "id": "B10",
-      "name": "Cleytxs",
-      "label": "10-B",
-      "pf": 24.1
+      "pf": 23.4
      },
      {
       "id": "B12",
@@ -4281,10 +4275,10 @@
       "pf": 29.0
      },
      {
-      "id": "B11",
-      "name": "GORDINHAS AJEITADAS",
-      "label": "11-B",
-      "pf": 47.5
+      "id": "B10",
+      "name": "Cleytxs",
+      "label": "10-B",
+      "pf": 37.1
      },
      {
       "id": "B3",
@@ -4293,40 +4287,46 @@
       "pf": 47.6
      },
      {
-      "id": "B5",
-      "name": "ACosta13",
-      "label": "5-B",
-      "pf": 49.9
-     },
-     {
       "id": "B2",
       "name": "Buenos Aires Soldiers",
       "label": "2-B",
       "pf": 50.3
      },
      {
-      "id": "B9",
-      "name": "Lecollas",
-      "label": "9-B",
-      "pf": 55.9
+      "id": "B11",
+      "name": "GORDINHAS AJEITADAS",
+      "label": "11-B",
+      "pf": 55.5
+     },
+     {
+      "id": "B5",
+      "name": "ACosta13",
+      "label": "5-B",
+      "pf": 56.6
      },
      {
       "id": "B8",
       "name": "helinhob",
       "label": "8-B",
-      "pf": 59.6
+      "pf": 65.2
      },
      {
-      "id": "B7",
-      "name": "mathestevo",
-      "label": "7-B",
-      "pf": 93.1
+      "id": "B9",
+      "name": "Lecollas",
+      "label": "9-B",
+      "pf": 65.9
      },
      {
       "id": "B1",
       "name": "packertricolor",
       "label": "1-B",
-      "pf": 115.74
+      "pf": 125.74
+     },
+     {
+      "id": "B7",
+      "name": "mathestevo",
+      "label": "7-B",
+      "pf": 130.1
      }
     ],
     "loser": null
@@ -4337,19 +4337,13 @@
       "id": "C10",
       "name": "Ewertonb0",
       "label": "10-C",
-      "pf": 15.8
+      "pf": 23.8
      },
      {
       "id": "C5",
       "name": "Green Bay Palmeiras",
       "label": "5-C",
       "pf": 27.1
-     },
-     {
-      "id": "C7",
-      "name": "mathssg",
-      "label": "7-C",
-      "pf": 28.9
      },
      {
       "id": "C2",
@@ -4361,19 +4355,13 @@
       "id": "C1",
       "name": "Marília Cookies",
       "label": "1-C",
-      "pf": 32.2
+      "pf": 39.2
      },
      {
       "id": "C12",
       "name": "LucasWMelo",
       "label": "12-C",
-      "pf": 35.6
-     },
-     {
-      "id": "C4",
-      "name": "Gleberson1914",
-      "label": "4-C",
-      "pf": 36.26
+      "pf": 39.8
      },
      {
       "id": "C3",
@@ -4382,22 +4370,34 @@
       "pf": 41.5
      },
      {
+      "id": "C4",
+      "name": "Gleberson1914",
+      "label": "4-C",
+      "pf": 46.26
+     },
+     {
       "id": "C8",
       "name": "Montreal Sharks",
       "label": "8-C",
-      "pf": 50.4
+      "pf": 56.0
      },
      {
       "id": "C11",
       "name": "Guizao3597",
       "label": "11-C",
-      "pf": 51.34
+      "pf": 62.44
      },
      {
       "id": "C9",
       "name": "PhillyFlinstons",
       "label": "9-C",
       "pf": 75.6
+     },
+     {
+      "id": "C7",
+      "name": "mathssg",
+      "label": "7-C",
+      "pf": 84.1
      },
      {
       "id": "C6",
@@ -4417,16 +4417,10 @@
       "pf": 13.0
      },
      {
-      "id": "D12",
-      "name": "Lord Bo Nix",
-      "label": "12-D",
-      "pf": 26.7
-     },
-     {
       "id": "D8",
       "name": "SSS",
       "label": "8-D",
-      "pf": 27.06
+      "pf": 31.84
      },
      {
       "id": "D3",
@@ -4435,28 +4429,28 @@
       "pf": 41.3
      },
      {
-      "id": "D6",
-      "name": "Peladeiros FC",
-      "label": "6-D",
-      "pf": 41.7
-     },
-     {
       "id": "D5",
       "name": "CrackMitalo",
       "label": "5-D",
-      "pf": 43.1
+      "pf": 47.1
+     },
+     {
+      "id": "D12",
+      "name": "Lord Bo Nix",
+      "label": "12-D",
+      "pf": 50.7
      },
      {
       "id": "D1",
       "name": "Green Bay Cheek Clappers",
       "label": "1-D",
-      "pf": 45.56
+      "pf": 60.56
      },
      {
       "id": "D10",
       "name": "Araguaia Fantasy",
       "label": "10-D",
-      "pf": 59.5
+      "pf": 64.5
      },
      {
       "id": "D7",
@@ -4468,19 +4462,25 @@
       "id": "D9",
       "name": "Call Me Mayebe",
       "label": "9-D",
-      "pf": 76.8
+      "pf": 82.4
      },
      {
       "id": "D4",
       "name": "Osasco Pigeons",
       "label": "4-D",
-      "pf": 78.3
+      "pf": 89.4
      },
      {
       "id": "D11",
       "name": "Joabe929305",
       "label": "11-D",
       "pf": 89.76
+     },
+     {
+      "id": "D6",
+      "name": "Peladeiros FC",
+      "label": "6-D",
+      "pf": 100.9
      }
     ],
     "loser": null
@@ -4494,58 +4494,58 @@
       "pf": 18.3
      },
      {
-      "id": "E5",
-      "name": "MVP1727",
-      "label": "5-E",
-      "pf": 23.76
-     },
-     {
       "id": "E9",
       "name": "frostzx",
       "label": "9-E",
       "pf": 25.0
      },
      {
-      "id": "E3",
-      "name": "Explosion Raiders",
-      "label": "3-E",
-      "pf": 49.8
-     },
-     {
-      "id": "E8",
-      "name": "Felipesimoes",
-      "label": "8-E",
-      "pf": 52.4
-     },
-     {
-      "id": "E2",
-      "name": "pedrotti",
-      "label": "2-E",
-      "pf": 53.5
-     },
-     {
-      "id": "E10",
-      "name": "Cheesehead 🧀",
-      "label": "10-E",
-      "pf": 57.74
+      "id": "E5",
+      "name": "MVP1727",
+      "label": "5-E",
+      "pf": 29.36
      },
      {
       "id": "E1",
       "name": "Khrstxn",
       "label": "1-E",
-      "pf": 58.4
+      "pf": 63.4
      },
      {
-      "id": "E6",
-      "name": "Gumagol971",
-      "label": "6-E",
-      "pf": 76.3
+      "id": "E8",
+      "name": "Felipesimoes",
+      "label": "8-E",
+      "pf": 69.6
+     },
+     {
+      "id": "E3",
+      "name": "Explosion Raiders",
+      "label": "3-E",
+      "pf": 70.9
+     },
+     {
+      "id": "E10",
+      "name": "Cheesehead 🧀",
+      "label": "10-E",
+      "pf": 75.84
      },
      {
       "id": "E12",
       "name": "Criciúma-Miners",
       "label": "12-E",
       "pf": 77.5
+     },
+     {
+      "id": "E6",
+      "name": "Gumagol971",
+      "label": "6-E",
+      "pf": 87.3
+     },
+     {
+      "id": "E2",
+      "name": "pedrotti",
+      "label": "2-E",
+      "pf": 92.5
      },
      {
       "id": "E11",
