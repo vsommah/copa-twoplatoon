@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:42:25+00:00",
+ "generated_at": "2026-12-31T03:30:34+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
  "nfl_week": 17,
@@ -4207,7 +4207,7 @@
       "id": "A11",
       "name": "Wasted Years",
       "label": "11-A",
-      "pf": 199.7
+      "pf": 201.7
      },
      {
       "id": "A4",
@@ -4290,7 +4290,7 @@
       "id": "B1",
       "name": "packertricolor",
       "label": "1-B",
-      "pf": 203.74
+      "pf": 201.74
      },
      {
       "id": "B11",
@@ -4397,7 +4397,7 @@
       "id": "C8",
       "name": "Montreal Sharks",
       "label": "8-C",
-      "pf": 266.34
+      "pf": 268.34
      },
      {
       "id": "C7",
@@ -4462,7 +4462,7 @@
       "id": "D4",
       "name": "Osasco Pigeons",
       "label": "4-D",
-      "pf": 240.6
+      "pf": 239.6
      },
      {
       "id": "D1",
@@ -4480,7 +4480,7 @@
       "id": "D6",
       "name": "Peladeiros FC",
       "label": "6-D",
-      "pf": 273.38
+      "pf": 271.38
      }
     ],
     "loser": "D5"
@@ -4551,7 +4551,7 @@
       "id": "E6",
       "name": "Gumagol971",
       "label": "6-E",
-      "pf": 263.9
+      "pf": 265.9
      }
     ],
     "loser": "E8"
