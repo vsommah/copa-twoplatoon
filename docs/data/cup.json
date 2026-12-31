@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:30:34+00:00",
+ "generated_at": "2026-12-31T12:01:36+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
  "nfl_week": 17,
@@ -4201,19 +4201,19 @@
       "id": "A9",
       "name": "Manga5",
       "label": "9-A",
-      "pf": 194.14
-     },
-     {
-      "id": "A11",
-      "name": "Wasted Years",
-      "label": "11-A",
-      "pf": 201.7
+      "pf": 193.14
      },
      {
       "id": "A4",
       "name": "Dream Team",
       "label": "4-A",
       "pf": 202.54
+     },
+     {
+      "id": "A11",
+      "name": "Wasted Years",
+      "label": "11-A",
+      "pf": 202.7
      },
      {
       "id": "A8",
@@ -4343,7 +4343,7 @@
       "id": "C11",
       "name": "Guizao3597",
       "label": "11-C",
-      "pf": 166.04
+      "pf": 165.04
      },
      {
       "id": "C10",
