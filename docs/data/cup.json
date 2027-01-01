@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:32:41+00:00",
+ "generated_at": "2027-01-01T09:31:15+00:00",
  "season": 2026,
  "title": "Copa TwoPlatoon",
  "nfl_week": 17,
@@ -4096,11 +4096,11 @@
       {
        "week": 17,
        "state": "live",
-       "a": 0,
+       "a": 30.8,
        "b": 0
       }
      ],
-     "total_a": 0,
+     "total_a": 30.8,
      "total_b": 0,
      "winner": null,
      "tiebreak": false
